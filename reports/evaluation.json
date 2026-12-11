@@ -1,0 +1,18 @@
+{
+  "questions": 25,
+  "answerable": 20,
+  "unanswerable": 5,
+  "chunks_indexed": 21,
+  "context_recall@5": 0.95,
+  "context_precision@5": 0.483,
+  "citation_accuracy": 0.95,
+  "refusal_accuracy": 1.0,
+  "false_refusal_rate": 0.0,
+  "latency_p50_ms": 0.27,
+  "latency_p95_ms": 0.39,
+  "ablation_recall@5": {
+    "bm25": 0.95,
+    "vector": 0.95,
+    "hybrid": 0.95
+  }
+}
